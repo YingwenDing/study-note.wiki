@@ -6,3 +6,5 @@
 *  [Cox Model Assumptions](http://www.sthda.com/english/wiki/cox-model-assumptions)
 * [Determine optimal cutpoints for numerical variables in survival plots](http://r-addict.com/2016/11/21/Optimal-Cutpoint-maxstat.html)
 * [Survival plots have never been so informative](http://r-addict.com/2016/05/23/Informative-Survival-Plots.html)
+* [Survival Analysis with R (has TCGA example)](https://bioconnector.github.io/workshops/r-survival.html)
+* [curated list of the best relevant R survival analysis packages and functions](https://rviews.rstudio.com/2017/09/25/survival-analysis-with-r/)
