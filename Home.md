@@ -13,3 +13,5 @@
 
 # TCGA data exploration 
 * [Overview and Few Ways of Downloading TCGA Data](http://r-addict.com/2016/07/22/BioC2016-RTCGA.html)
+
+* [find synthetical drug-r package? need to check, comment from R addit blog for survival?](https://github.com/chapmandu2/CollateralVulnerability2016)
