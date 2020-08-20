@@ -18,3 +18,4 @@
 
 # Statistics
 [power and sample size](http://www.3rs-reduction.co.uk/html/6__power_and_sample_size.html)
+[RNA-seq中的统计问题](https://ming-lian.github.io/2019/02/08/Stat-on-RNAseq/)
