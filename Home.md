@@ -17,5 +17,5 @@
 * [find synthetical drug-r package? need to check, comment from R addit blog for survival?](https://github.com/chapmandu2/CollateralVulnerability2016)
 
 # Statistics
-[power and sample size](http://www.3rs-reduction.co.uk/html/6__power_and_sample_size.html)
-[RNA-seq中的统计问题](https://ming-lian.github.io/2019/02/08/Stat-on-RNAseq/)
+* [power and sample size](http://www.3rs-reduction.co.uk/html/6__power_and_sample_size.html)
+* [RNA-seq中的统计问题](https://ming-lian.github.io/2019/02/08/Stat-on-RNAseq/)
