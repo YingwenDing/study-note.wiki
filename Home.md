@@ -22,5 +22,5 @@
 * [Cohen's Kappa](https://towardsdatascience.com/multi-class-metrics-made-simple-the-kappa-score-aka-cohens-kappa-coefficient-bdea137af09c)
 * [Precision and Recall](https://towardsdatascience.com/multi-class-metrics-made-simple-part-i-precision-and-recall-9250280bddc2)
 
-#Machine Learning
-[Logistic Regression, Model Selection, and Cross Validation](http://www-personal.umich.edu/~gaozheng/teaching/stats414/LogisticReg/LogisticReg.html)
+# Machine Learning
+* [Logistic Regression, Model Selection, and Cross Validation](http://www-personal.umich.edu/~gaozheng/teaching/stats414/LogisticReg/LogisticReg.html)
