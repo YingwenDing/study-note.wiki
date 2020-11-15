@@ -24,3 +24,4 @@
 
 # Machine Learning
 * [Logistic Regression, Model Selection, and Cross Validation](http://www-personal.umich.edu/~gaozheng/teaching/stats414/LogisticReg/LogisticReg.html)
+* [CROSS VALIDATION](https://bookdown.org/content/4818/cross-validation.html)
