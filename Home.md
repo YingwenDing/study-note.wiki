@@ -21,6 +21,7 @@
 * [RNA-seq中的统计问题](https://ming-lian.github.io/2019/02/08/Stat-on-RNAseq/)
 * [Cohen's Kappa](https://towardsdatascience.com/multi-class-metrics-made-simple-the-kappa-score-aka-cohens-kappa-coefficient-bdea137af09c)
 * [Precision and Recall](https://towardsdatascience.com/multi-class-metrics-made-simple-part-i-precision-and-recall-9250280bddc2)
+* [FDR q-value](https://www.nonlinear.com/support/progenesis/comet/faq/v2.0/pq-values.aspx)
 
 # Machine Learning
 * [Logistic Regression, Model Selection, and Cross Validation](http://www-personal.umich.edu/~gaozheng/teaching/stats414/LogisticReg/LogisticReg.html)
